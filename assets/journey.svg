@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity="0.035"/></pattern>
+    <style>
+      .y{fill:#ffffff;font-size:22px;font-weight:700}
+      .h{fill:#22d3ee;font-size:14px;font-weight:600}
+      .p{fill:#94a3b8;font-size:13px}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <text x="40" y="46" fill="#22d3ee" font-size="11" font-weight="700" letter-spacing="2">JOURNEY</text>
+  <text x="40" y="74" fill="#ffffff" font-size="22" font-weight="700">From one model to an agent platform</text>
+
+  <rect x="60" y="128" width="1080" height="4" rx="2" fill="url(#line)"/>
+  <rect x="60" y="128" width="0" height="4" rx="2" fill="#ffffff" opacity="0.5"><animate attributeName="width" values="0;1080;1080" keyTimes="0;0.8;1" dur="6s" repeatCount="indefinite"/></rect>
+
+  <g transform="translate(100 130)">
+    <circle r="9" fill="#0b1020" stroke="#7c5cff" stroke-width="3"/>
+    <text x="-30" y="48" class="y">2022</text>
+    <text x="-30" y="74" class="h">Document vision</text>
+    <text x="-30" y="96" class="p">Classification and</text>
+    <text x="-30" y="114" class="p">OCR preprocessing</text>
+  </g>
+  <g transform="translate(330 130)">
+    <circle r="9" fill="#0b1020" stroke="#7c5cff" stroke-width="3"/>
+    <text x="-30" y="48" class="y">2023</text>
+    <text x="-30" y="74" class="h">First LLM wave</text>
+    <text x="-30" y="96" class="p">GPT intent and sub-intent,</text>
+    <text x="-30" y="114" class="p">AR helpdesk</text>
+  </g>
+  <g transform="translate(560 130)">
+    <circle r="9" fill="#0b1020" stroke="#4f9cf5" stroke-width="3"/>
+    <text x="-30" y="48" class="y">2024</text>
+    <text x="-30" y="74" class="h">NLU at scale</text>
+    <text x="-30" y="96" class="p">Metadata-driven extraction,</text>
+    <text x="-30" y="114" class="p">vision models, multilingual</text>
+  </g>
+  <g transform="translate(790 130)">
+    <circle r="9" fill="#0b1020" stroke="#22d3ee" stroke-width="3"/>
+    <text x="-30" y="48" class="y">2025</text>
+    <text x="-30" y="74" class="h">Agentic pipelines</text>
+    <text x="-30" y="96" class="p">Predictive coding, entity</text>
+    <text x="-30" y="114" class="p">matching, AP assistant</text>
+  </g>
+  <g transform="translate(1020 130)">
+    <circle r="12" fill="#22d3ee"><animate attributeName="r" values="11;14;11" dur="2s" repeatCount="indefinite"/></circle>
+    <circle r="20" fill="none" stroke="#22d3ee" stroke-opacity="0.4"><animate attributeName="r" values="12;24;12" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="-30" y="48" class="y">2026</text>
+    <text x="-30" y="74" class="h">Autonomy + self-service</text>
+    <text x="-30" y="96" class="p">Rules engine, learnings,</text>
+    <text x="-30" y="114" class="p">MCP consoles, model routing</text>
+  </g>
+</svg>

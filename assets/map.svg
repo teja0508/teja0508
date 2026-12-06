@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity="0.035"/></pattern>
+    <style>
+      .card{fill:#0f1730;stroke:#26305a;stroke-width:1.5}
+      .n{fill:#22d3ee;font-size:12px;font-weight:700;letter-spacing:2px}
+      .h{fill:#ffffff;font-size:20px;font-weight:700}
+      .sub{fill:#64748b;font-size:12px;font-weight:600;letter-spacing:1px}
+      .b{fill:#cbd5e1;font-size:13.5px}
+      .dot{fill:#7c5cff}
+    </style>
+  </defs>
+  <rect width="1200" height="800" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="800" rx="18" fill="url(#grid)"/>
+
+  <text x="40" y="46" fill="#22d3ee" font-size="11" font-weight="700" letter-spacing="2">EVERYTHING I'VE BUILT</text>
+  <text x="40" y="74" fill="#ffffff" font-size="22" font-weight="700">Six areas, one platform</text>
+  <text x="40" y="98" fill="#94a3b8" font-size="14">From the model call to the console a customer clicks, across the finance back office.</text>
+
+  <!-- card template: 360 x 310 -->
+  <g transform="translate(40 124)">
+    <rect class="card" width="360" height="310" rx="16"/>
+    <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
+    <text x="44" y="44" class="n">01 · HELPDESK AUTOMATION</text>
+    <text x="44" y="70" class="h">AP, AR and collections inboxes</text>
+    <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">Triage, intent and thread intelligence</text>
+    <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Reads PDF, Excel and Word attachments</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Customer rules with conflict handling</text>
+    <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Rule suggestions learnt from analyst edits</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Reply assessment and autonomy levels</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Autonomous query agent, dunning outreach</text>
+  </g>
+
+  <g transform="translate(420 124)">
+    <rect class="card" width="360" height="310" rx="16"/>
+    <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
+    <text x="44" y="44" class="n">02 · DOCUMENT AI</text>
+    <text x="44" y="70" class="h">AP Invoices extraction</text>
+    <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">Header, line-item and extended fields</text>
+    <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Field instructions in plain English</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Business-rules platform, AI suggestions</text>
+    <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Duplicate-check policies and holds</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Lookup tables and OCR keyword rules</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Document translation, rotated pages</text>
+  </g>
+
+  <g transform="translate(800 124)">
+    <rect class="card" width="360" height="310" rx="16"/>
+    <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
+    <text x="44" y="44" class="n">03 · FINANCE INTELLIGENCE</text>
+    <text x="44" y="70" class="h">Coding, matching, remittance</text>
+    <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">Predictive GL coding, resolution ladder</text>
+    <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Pattern switches per tenant and vendor</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Vendor, customer and entity matching</text>
+    <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Identity match for vendor risk</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">AR remittance mapping from spreadsheets</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Excel extraction with customer hints</text>
+  </g>
+
+  <g transform="translate(40 454)">
+    <rect class="card" width="360" height="310" rx="16"/>
+    <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
+    <text x="44" y="44" class="n">04 · AI AGENTS + CONSOLES</text>
+    <text x="44" y="70" class="h">Customers configure by chat</text>
+    <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">Auditoria Agent for AP Invoices</text>
+    <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Helpdesk set-up agent for AP and AR</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Playground: test before going live</text>
+    <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">MCP tool layer over validated APIs</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Console screens in React</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Gateway routes and audit of every change</text>
+  </g>
+
+  <g transform="translate(420 454)">
+    <rect class="card" width="360" height="310" rx="16"/>
+    <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
+    <text x="44" y="44" class="n">05 · LLM PLATFORM</text>
+    <text x="44" y="70" class="h">Reliable at enterprise scale</text>
+    <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">Per-tenant model routing and rollouts</text>
+    <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">OpenAI, Gemini, Bedrock, OCI, Baseten</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Structured output that survives messy text</text>
+    <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Re-drives, retries and burst handling</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Guard screening and PII masking</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Sharded, multi-tenant job routing</text>
+  </g>
+
+  <g transform="translate(800 454)">
+    <rect class="card" width="360" height="310" rx="16"/>
+    <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
+    <text x="44" y="44" class="n">06 · OPS + INSIGHT</text>
+    <text x="44" y="70" class="h">See it, measure it, fix it</text>
+    <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">AI usage and cost tracking, budget alerts</text>
+    <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Document analysis workbench</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Predictive-coding settings and reports</text>
+    <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Production replays and backtests</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Log and trace investigation playbooks</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Design docs, handbooks and RCAs</text>
+  </g>
+</svg>
