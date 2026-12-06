@@ -25,6 +25,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/learnings.svg" alt="The learning loop: analyst corrections are collected, grouped and gated, explained by the model, checked for conflicts, and become live rules once a person accepts them" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/map.svg" alt="Six areas: helpdesk automation, document AI, finance intelligence, AI agents and consoles, LLM platform, ops and insight" width="100%" />
 </p>
 
