@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="924" viewBox="0 0 1200 924" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
@@ -12,8 +12,8 @@
       .dot{fill:#7c5cff}
     </style>
   </defs>
-  <rect width="1200" height="860" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="860" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="924" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="924" rx="18" fill="url(#grid)"/>
 
   <text x="40" y="46" fill="#22d3ee" font-size="11" font-weight="700" letter-spacing="2">EVERYTHING I'VE BUILT</text>
   <text x="40" y="74" fill="#ffffff" font-size="22" font-weight="700">Six areas, one platform</text>
@@ -21,7 +21,7 @@
 
   <!-- card template: 360 x 310 -->
   <g transform="translate(40 124)">
-    <rect class="card" width="360" height="340" rx="16"/>
+    <rect class="card" width="360" height="372" rx="16"/>
     <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
     <text x="44" y="44" class="n">01 · HELPDESK AUTOMATION</text>
     <text x="44" y="70" class="h">AP, AR and collections inboxes</text>
@@ -29,13 +29,14 @@
     <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Reads PDF, Excel and Word attachments</text>
     <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Customer rules with conflict handling</text>
     <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Rule suggestions learnt from analyst edits</text>
-    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Reply assessment and autonomy levels</text>
+    <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Governed autonomy: reply assessment, levels</text>
     <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Autonomous query agent, dunning outreach</text>
     <circle class="dot" cx="30" cy="306" r="3"/><text x="44" y="311" class="b">Draft gap check: asks for what is missing</text>
+    <circle class="dot" cx="30" cy="338" r="3"/><text x="44" y="343" class="b">Rulebook v2: rules compiled to scoped logic</text>
   </g>
 
   <g transform="translate(420 124)">
-    <rect class="card" width="360" height="340" rx="16"/>
+    <rect class="card" width="360" height="372" rx="16"/>
     <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
     <text x="44" y="44" class="n">02 · DOCUMENT AI</text>
     <text x="44" y="70" class="h">AP Invoices extraction</text>
@@ -44,26 +45,28 @@
     <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Business-rules platform, AI suggestions</text>
     <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Duplicate-check policies and holds</text>
     <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Lookup tables and OCR keyword rules</text>
-    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Document translation, rotated pages</text>
+    <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Multi-invoice PDF splitting, translation</text>
     <circle class="dot" cx="30" cy="306" r="3"/><text x="44" y="311" class="b">Multilingual email and documents</text>
+    <circle class="dot" cx="30" cy="338" r="3"/><text x="44" y="343" class="b">Native-PDF LLM extraction, OCR-grounded</text>
   </g>
 
   <g transform="translate(800 124)">
-    <rect class="card" width="360" height="340" rx="16"/>
+    <rect class="card" width="360" height="372" rx="16"/>
     <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
     <text x="44" y="44" class="n">03 · FINANCE INTELLIGENCE</text>
     <text x="44" y="70" class="h">Coding, matching, remittance</text>
     <circle class="dot" cx="30" cy="114" r="3"/><text x="44" y="119" class="b">Predictive GL coding, resolution ladder</text>
     <circle class="dot" cx="30" cy="146" r="3"/><text x="44" y="151" class="b">Pattern switches per tenant and vendor</text>
-    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">Vendor, customer and entity matching</text>
+    <circle class="dot" cx="30" cy="178" r="3"/><text x="44" y="183" class="b">3-tier vendor match, vision LLM tiebreak</text>
     <circle class="dot" cx="30" cy="210" r="3"/><text x="44" y="215" class="b">Identity match for vendor risk</text>
     <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">AR remittance mapping from spreadsheets</text>
     <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Excel extraction with customer hints</text>
     <circle class="dot" cx="30" cy="306" r="3"/><text x="44" y="311" class="b">Learns from analyst coding corrections</text>
+    <circle class="dot" cx="30" cy="338" r="3"/><text x="44" y="343" class="b">Statements and AR aging spreadsheets</text>
   </g>
 
-  <g transform="translate(40 484)">
-    <rect class="card" width="360" height="340" rx="16"/>
+  <g transform="translate(40 516)">
+    <rect class="card" width="360" height="372" rx="16"/>
     <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
     <text x="44" y="44" class="n">04 · AI AGENTS + CONSOLES</text>
     <text x="44" y="70" class="h">Customers configure by chat</text>
@@ -74,10 +77,11 @@
     <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Console screens in React</text>
     <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Gateway routes and audit of every change</text>
     <circle class="dot" cx="30" cy="306" r="3"/><text x="44" y="311" class="b">Chat guard that stops prompt attacks</text>
+    <circle class="dot" cx="30" cy="338" r="3"/><text x="44" y="343" class="b">Internal tools app with RBAC and Auth0</text>
   </g>
 
-  <g transform="translate(420 484)">
-    <rect class="card" width="360" height="340" rx="16"/>
+  <g transform="translate(420 516)">
+    <rect class="card" width="360" height="372" rx="16"/>
     <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
     <text x="44" y="44" class="n">05 · LLM PLATFORM</text>
     <text x="44" y="70" class="h">Reliable at enterprise scale</text>
@@ -88,10 +92,11 @@
     <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Guard screening and PII masking</text>
     <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Sharded, multi-tenant job routing</text>
     <circle class="dot" cx="30" cy="306" r="3"/><text x="44" y="311" class="b">Shared LLM library used by every service</text>
+    <circle class="dot" cx="30" cy="338" r="3"/><text x="44" y="343" class="b">LLM observability across services</text>
   </g>
 
-  <g transform="translate(800 484)">
-    <rect class="card" width="360" height="340" rx="16"/>
+  <g transform="translate(800 516)">
+    <rect class="card" width="360" height="372" rx="16"/>
     <rect x="24" y="24" width="6" height="52" rx="3" fill="url(#acc)"/>
     <text x="44" y="44" class="n">06 · OPS + INSIGHT</text>
     <text x="44" y="70" class="h">See it, measure it, fix it</text>
@@ -102,5 +107,6 @@
     <circle class="dot" cx="30" cy="242" r="3"/><text x="44" y="247" class="b">Log and trace investigation playbooks</text>
     <circle class="dot" cx="30" cy="274" r="3"/><text x="44" y="279" class="b">Design docs, handbooks and RCAs</text>
     <circle class="dot" cx="30" cy="306" r="3"/><text x="44" y="311" class="b">Cost per app, source and pipeline stage</text>
+    <circle class="dot" cx="30" cy="338" r="3"/><text x="44" y="343" class="b">Fleet-wide audits and LLM cost analysis</text>
   </g>
 </svg>
